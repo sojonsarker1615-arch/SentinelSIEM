@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SentinelSIEM local environment and sensitive data
+.env.*
+!.env.example
+
+# Local databases and runtime data
+backend/data/*
+!backend/data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# SentinelSIEM private keys and SQLite runtime files
+*.key
+*.db-wal
+*.db-shm
+
+# Private PEM key files
+*_private.pem
+*-private.pem
+*_private_key.pem
+*-private-key.pem
