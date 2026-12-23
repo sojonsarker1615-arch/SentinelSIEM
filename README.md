@@ -4,7 +4,7 @@
 
 *Collect. Analyze. Detect. Correlate. Respond.*
 
-> **Status:** Phase 01 — Project Foundation implemented.
+> **Status:** Phase 01 and Phase 02 implemented.
 > Development and validation are proceeding phase by phase.
 
 ## About the Project
@@ -59,6 +59,19 @@ Implemented:
 
 Phase 01 validation results are documented in [Phase 01 Foundation](docs/PHASE_01_FOUNDATION.md).
 
+### Phase 02 — Database Foundation and Source Authentication
+
+Implemented:
+- SQLAlchemy models for users, hosts, log sources and API keys
+- Alembic migration configuration and initial schema migration
+- SQLite foreign-key enforcement
+- Local source registration and management CLI
+- Secure API key generation and SHA-256 hash-only storage
+- API key validation, expiration and revocation
+- Automated database, authentication and CLI tests
+
+Latest validation: 23 automated tests passed. See [Phase 02 Database and Source Authentication](docs/PHASE_02_DATABASE_AUTH.md).
+
 ## Development Roadmap
 
 Development follows 12 phases, from project foundation to security testing and release. Each phase is reviewed and validated before proceeding.
@@ -69,6 +82,7 @@ See the [Master Blueprint](docs/MASTER_BLUEPRINT.md) for the authoritative archi
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md)
 - [Phase 01 — Project Foundation](docs/PHASE_01_FOUNDATION.md)
+- [Phase 02 — Database Foundation and Source Authentication](docs/PHASE_02_DATABASE_AUTH.md)
 
 ## Disclaimer
 
